@@ -1,0 +1,2878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ascent Institute | Learn Better. Dream Higher.</title>
+
+    <meta name="description"
+        content="Ascent Institute provides expert Mathematics, Physics, Chemistry, Biology and Computer Science education across international and Indian curricula.">
+
+    <meta name="theme-color" content="#03142d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBAL RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            color: #071936;
+            background: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font-family: inherit;
+        }
+
+        .container {
+            width: min(1180px, 90%);
+            margin: auto;
+        }
+
+        section {
+            scroll-margin-top: 90px;
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        .navbar {
+            height: 88px;
+            background: #03142d;
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-mark {
+            width: 45px;
+            height: 50px;
+            position: relative;
+        }
+
+        .logo-mark::before {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: 20px solid transparent;
+            border-right: 20px solid transparent;
+            border-bottom: 45px solid #176fe5;
+            transform: skewX(-8deg);
+        }
+
+        .logo-mark::after {
+            content: "";
+            position: absolute;
+            width: 10px;
+            height: 35px;
+            background: #ffffff;
+            transform: skewX(-18deg);
+            left: 18px;
+            top: 7px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-main {
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            letter-spacing: 5px;
+            margin-top: 6px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255,255,255,.92);
+            transition: .25s;
+        }
+
+        .nav-links a:hover {
+            color: #3184f5;
+        }
+
+        .nav-btn {
+            background: #176fe5;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: 600 !important;
+        }
+
+        .nav-btn:hover {
+            background: #287ff0;
+            color: #ffffff !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            min-height: 520px;
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #061a38 0%,
+                    #071d3c 35%,
+                    rgba(7,29,60,.88) 50%,
+                    rgba(7,29,60,.15) 100%
+                ),
+                url("Ascend Page/a_clean_modern_educational_website_landing_page_s copy.png");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-container {
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            width: 500px;
+            padding: 60px 0;
+        }
+
+        .hero h1 {
+            font-size: clamp(44px, 5vw, 60px);
+            line-height: 1.08;
+            letter-spacing: -2px;
+        }
+
+        .hero h1 span {
+            display: block;
+            color: #1876ed;
+        }
+
+        .hero-line {
+            width: 72px;
+            height: 2px;
+            background: #1976ed;
+            margin: 20px 0;
+        }
+
+        .hero-description {
+            font-size: 15px;
+            color: rgba(255,255,255,.88);
+            margin-bottom: 28px;
+            max-width: 450px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 12px 19px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: .25s;
+        }
+
+        .btn-primary {
+            background: #176fe5;
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background: #2b80f1;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            color: #ffffff;
+            border: 1px solid rgba(255,255,255,.75);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: #ffffff;
+            color: #071936;
+        }
+
+
+        /* =====================================================
+           FEATURE STRIP
+        ===================================================== */
+
+        .features {
+            background: #ffffff;
+            padding: 28px 0;
+            box-shadow: 0 3px 15px rgba(0,0,0,.04);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 4px 18px;
+            border-right: 1px solid #dce3ed;
+        }
+
+        .feature:last-child {
+            border-right: none;
+        }
+
+        .feature-icon {
+            min-width: 60px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #eef5ff;
+            color: #0d61c8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .feature h3 {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .feature p {
+            font-size: 11px;
+            color: #475875;
+        }
+
+
+        /* =====================================================
+           GENERAL SECTIONS
+        ===================================================== */
+
+        .section {
+            padding: 65px 0;
+        }
+
+        .section-light {
+            background: #f5f8fc;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 27px;
+        }
+
+        .title-line {
+            width: 50px;
+            height: 2px;
+            background: #176fe5;
+            margin: 10px auto 0;
+        }
+
+
+        /* =====================================================
+           SUBJECTS
+        ===================================================== */
+
+        .subjects-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 13px;
+        }
+
+        .subject-card {
+            background: #ffffff;
+            border: 1px solid #e0e7f0;
+            border-radius: 8px;
+            min-height: 155px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            padding: 20px 10px;
+
+            transition: .25s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(20,70,130,.1);
+        }
+
+        .subject-icon {
+            color: #0759bd;
+            font-size: 31px;
+            margin-bottom: 15px;
+        }
+
+        .subject-card h3 {
+            font-size: 15px;
+        }
+
+        .subject-description {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 20px;
+            color: #263d5d;
+        }
+
+
+        /* =====================================================
+           CURRICULUM
+        ===================================================== */
+
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .curriculum-card {
+            min-height: 180px;
+            border-radius: 10px;
+            padding: 30px;
+
+            display: flex;
+            gap: 22px;
+        }
+
+        .international {
+            background: linear-gradient(120deg,#eff6ff,#e8f2ff);
+        }
+
+        .indian {
+            background: linear-gradient(120deg,#f0faf2,#eaf8ed);
+        }
+
+        .curriculum-icon {
+            min-width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: #dcecff;
+            color: #075aa9;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 27px;
+        }
+
+        .indian .curriculum-icon {
+            background: #dcefe0;
+            color: #167346;
+        }
+
+        .curriculum-content h3 {
+            font-size: 18px;
+            margin-bottom: 7px;
+        }
+
+        .curriculum-list {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .curriculum-content p {
+            font-size: 12px;
+            color: #314762;
+        }
+
+
+        /* =====================================================
+           FOUNDERS
+        ===================================================== */
+
+        .founders-section {
+            background: #ffffff;
+        }
+
+        .founders-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .founder-card {
+            background: #f7f9fc;
+            border: 1px solid #e1e7ef;
+            border-radius: 12px;
+            padding: 30px;
+
+            display: flex;
+            gap: 25px;
+
+            transition: .25s;
+        }
+
+        .founder-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(20,50,100,.09);
+        }
+
+        .founder-photo {
+            width: 125px;
+            height: 150px;
+            flex-shrink: 0;
+
+            border-radius: 9px;
+
+            background: linear-gradient(145deg,#dcecff,#eef5ff);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #176fe5;
+            font-size: 45px;
+        }
+
+        .founder-info h3 {
+            font-size: 21px;
+            margin-bottom: 3px;
+        }
+
+        .founder-role {
+            font-size: 11px;
+            color: #176fe5;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .founder-info p {
+            font-size: 13px;
+            color: #40526c;
+            margin-bottom: 10px;
+        }
+
+        .expert-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .expert-tag {
+            background: #eaf3ff;
+            color: #145ba9;
+            border-radius: 20px;
+            padding: 4px 9px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+
+        /* =====================================================
+           FACULTY
+        ===================================================== */
+
+        .faculty-section {
+            background: #f5f8fc;
+        }
+
+        .faculty-intro {
+            max-width: 650px;
+            margin: -18px auto 35px;
+            text-align: center;
+            font-size: 13px;
+            color: #52627a;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .faculty-card {
+            background: #ffffff;
+            border: 1px solid #e0e7f0;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: .25s;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(20,60,110,.1);
+        }
+
+        .faculty-photo {
+            height: 145px;
+
+            background: linear-gradient(145deg,#e9f2ff,#f5f9ff);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #176fe5;
+            font-size: 45px;
+        }
+
+        .faculty-info {
+            padding: 18px;
+        }
+
+        .faculty-info h3 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .faculty-subject {
+            color: #176fe5;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 9px;
+        }
+
+        .faculty-info p {
+            font-size: 11px;
+            color: #56657a;
+        }
+
+
+        /* =====================================================
+           WHY ASCENT
+        ===================================================== */
+
+        .why-section {
+            background: #031a38;
+            color: #ffffff;
+            padding: 50px 0;
+        }
+
+        .why-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .why-title h2 {
+            font-size: 24px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 18px;
+        }
+
+        .why-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .why-icon {
+            color: #1680f6;
+            font-size: 23px;
+        }
+
+        .why-item p {
+            font-size: 12px;
+        }
+
+
+        /* =====================================================
+           REVIEWS
+        ===================================================== */
+
+        .reviews-section {
+            background: #ffffff;
+        }
+
+        .reviews-intro {
+            max-width: 620px;
+            margin: -15px auto 35px;
+            text-align: center;
+            font-size: 13px;
+            color: #617087;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .review-card {
+            background: #ffffff;
+            border: 1px solid #e0e7ef;
+            border-radius: 11px;
+            padding: 23px;
+
+            transition:
+                transform .25s ease,
+                box-shadow .25s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(20,60,110,.08);
+        }
+
+        .review-top {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            margin-bottom: 13px;
+        }
+
+        .reviewer-avatar {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+
+            border-radius: 50%;
+
+            background: #eaf3ff;
+            color: #176fe5;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .review-top h4 {
+            font-size: 12px;
+            margin-bottom: 2px;
+        }
+
+        .review-top span {
+            font-size: 9px;
+            color: #7b8798;
+        }
+
+        .stars {
+            color: #f4b83f;
+            letter-spacing: 2px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .review-text {
+            font-size: 12px;
+            line-height: 1.75;
+            color: #48586f;
+        }
+
+        .reviews-note {
+            max-width: 650px;
+            margin: 25px auto 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+
+            font-size: 10px;
+            color: #7a8799;
+
+            text-align: center;
+        }
+
+        .reviews-note i {
+            color: #176fe5;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact-section {
+            background: #f5f8fc;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 30px;
+        }
+
+        .contact-info {
+            background: #031a38;
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 35px;
+        }
+
+        .contact-info h2 {
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info > p {
+            font-size: 13px;
+            color: rgba(255,255,255,.75);
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item-icon {
+            min-width: 40px;
+            height: 40px;
+            border-radius: 50%;
+
+            background: rgba(255,255,255,.09);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #2482ef;
+        }
+
+        .contact-item h4 {
+            font-size: 12px;
+            margin-bottom: 2px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            font-size: 13px;
+            color: rgba(255,255,255,.8);
+        }
+
+        .contact-item a:hover {
+            color: #ffffff;
+        }
+
+        .social-contact {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .social-contact a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,.18);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            transition: .2s;
+        }
+
+        .social-contact a:hover {
+            background: #176fe5;
+        }
+
+        .contact-form {
+            background: #ffffff;
+            border: 1px solid #e0e7ef;
+            border-radius: 12px;
+            padding: 35px;
+        }
+
+        .contact-form h3 {
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px 12px;
+
+            border: 1px solid #d6dfeb;
+            border-radius: 6px;
+
+            outline: none;
+            font-size: 13px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #176fe5;
+        }
+
+        .submit-btn {
+            width: 100%;
+            border: none;
+            background: #176fe5;
+            color: #ffffff;
+
+            padding: 13px;
+            border-radius: 6px;
+
+            font-weight: 600;
+            cursor: pointer;
+
+            transition: .2s;
+        }
+
+        .submit-btn:hover {
+            background: #287ff0;
+        }
+
+
+        /* =====================================================
+           FINAL CTA
+        ===================================================== */
+
+        .cta {
+            background: linear-gradient(110deg,#1757b4,#0d4caa);
+            color: #ffffff;
+            padding: 30px 0;
+        }
+
+        .cta-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .cta h2 {
+            font-size: 22px;
+        }
+
+        .cta p {
+            font-size: 13px;
+            opacity: .88;
+        }
+
+        .cta .btn {
+            background: #ffffff;
+            color: #0a4fae;
+            min-width: 165px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #031329;
+            color: #ffffff;
+            padding: 20px 0;
+        }
+
+        .footer-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-logo .logo-mark {
+            transform: scale(.55);
+            transform-origin: left center;
+            width: 30px;
+            margin-right: -10px;
+        }
+
+        .footer-logo-text {
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .copyright {
+            font-size: 10px;
+            color: rgba(255,255,255,.65);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 17px;
+        }
+
+        .social-links a {
+            font-size: 16px;
+            transition: .2s;
+        }
+
+        .social-links a:hover {
+            color: #2481f0;
+        }
+
+
+        /* =====================================================
+           FLOATING SOCIAL BUTTONS
+        ===================================================== */
+
+        .floating-social {
+            position: fixed;
+            right: 22px;
+            bottom: 25px;
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            z-index: 9999;
+        }
+
+        .floating-btn {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #ffffff;
+            font-size: 23px;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,.20);
+
+            transition:
+                transform .25s ease,
+                box-shadow .25s ease;
+        }
+
+        .floating-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 9px 25px rgba(0,0,0,.28);
+        }
+
+        .floating-btn.whatsapp {
+            background: #25D366;
+        }
+
+        .floating-btn.facebook {
+            background: #1877F2;
+        }
+
+        .floating-btn.instagram {
+            background: linear-gradient(
+                135deg,
+                #833AB4,
+                #E1306C,
+                #F77737
+            );
+        }
+
+        .floating-btn::before {
+            content: attr(data-tooltip);
+
+            position: absolute;
+            right: 64px;
+
+            background: #03142d;
+            color: #ffffff;
+
+            padding: 6px 10px;
+            border-radius: 5px;
+
+            font-size: 11px;
+            font-weight: 600;
+
+            white-space: nowrap;
+
+            opacity: 0;
+            visibility: hidden;
+
+            transform: translateX(5px);
+
+            transition: .2s ease;
+        }
+
+        .floating-btn:hover::before {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - TABLET
+        ===================================================== */
+
+        @media (max-width: 1050px) {
+
+            .nav-links {
+                gap: 16px;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .subjects-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .faculty-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-grid {
+                grid-template-columns: repeat(3, 1fr);
+                row-gap: 22px;
+            }
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - MOBILE NAV
+        ===================================================== */
+
+        @media (max-width: 800px) {
+
+            .navbar {
+                height: 72px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+
+                top: 72px;
+                left: 0;
+                right: 0;
+
+                background: #03142d;
+
+                padding: 20px 5%;
+
+                flex-direction: column;
+                align-items: stretch;
+
+                gap: 0;
+
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 12px 0;
+                border-bottom: 1px solid rgba(255,255,255,.07);
+            }
+
+            .nav-btn {
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .hero {
+                min-height: 560px;
+            }
+
+            .hero-container {
+                min-height: 560px;
+            }
+
+            .hero-content {
+                width: 100%;
+                max-width: 500px;
+            }
+
+            .founders-grid,
+            .curriculum-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cta-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - SMALL MOBILE
+        ===================================================== */
+
+        @media (max-width: 600px) {
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature {
+                border-right: none;
+                border-bottom: 1px solid #dce3ed;
+                padding: 13px 5px;
+            }
+
+            .feature:last-child {
+                border-bottom: none;
+            }
+
+            .subjects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .faculty-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .founder-card {
+                flex-direction: column;
+            }
+
+            .founder-photo {
+                width: 100%;
+                height: 180px;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .floating-social {
+                right: 14px;
+                bottom: 15px;
+                gap: 8px;
+            }
+
+            .floating-btn {
+                width: 45px;
+                height: 45px;
+                font-size: 20px;
+            }
+
+            .floating-btn::before {
+                display: none;
+            }
+        }
+
+
+        @media (max-width: 400px) {
+
+            .subjects-grid,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .logo-main {
+                font-size: 21px;
+            }
+
+            .logo-sub {
+                font-size: 10px;
+                letter-spacing: 4px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ===================================================== -->
+
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+
+                <div class="logo-mark"></div>
+
+                <div class="logo-text">
+                    <span class="logo-main">ASCEND</span>
+                    <span class="logo-sub">INSTITUTE</span>
+                </div>
+
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#curriculum">Curriculum</a>
+                <a href="#founders">Founders</a>
+                <a href="#faculty">Faculty</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+
+                <a href="#contact" class="nav-btn">
+                    Enquire Now
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <h1>
+                    Learn Better.
+                    <span>Dream Higher.</span>
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+                    At Ascend Institute, we empower students with
+                    conceptual clarity, academic excellence and the
+                    confidence to achieve their goals.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#contact" class="btn btn-primary">
+                        Book a Free Consultation
+                    </a>
+
+                    <a href="#subjects" class="btn btn-outline">
+                        <i class="fa-regular fa-square-check"></i>
+                        Explore Subjects
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FEATURES
+    ===================================================== -->
+
+    <section class="features" id="about">
+
+        <div class="container features-grid">
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+
+                <div>
+                    <h3>Experienced Teachers</h3>
+                    <p>
+                        Subject experts with strong teaching
+                        and mentoring experience.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div>
+                    <h3>Concept Clarity</h3>
+                    <p>
+                        Strong fundamentals and deep
+                        understanding of concepts.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div>
+                    <h3>Personalized Learning</h3>
+                    <p>
+                        Learning plans tailored to every
+                        student's needs and goals.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <div>
+                    <h3>Academic Excellence</h3>
+                    <p>
+                        Focused preparation designed to help
+                        students perform their best.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SUBJECTS
+    ===================================================== -->
+
+    <section class="section section-light" id="subjects">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Subjects We Teach</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="subjects-grid">
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+
+                    <h3>Mathematics</h3>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        <i class="fa-solid fa-atom"></i>
+                    </div>
+
+                    <h3>Physics</h3>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        <i class="fa-solid fa-flask"></i>
+                    </div>
+
+                    <h3>Chemistry</h3>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+
+                    <h3>Biology</h3>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <h3>Computer Science</h3>
+
+                </div>
+
+            </div>
+
+
+            <p class="subject-description">
+                From foundational concepts to advanced topics,
+                we make learning effective, structured and enjoyable.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CURRICULUM
+    ===================================================== -->
+
+    <section class="section" id="curriculum">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Curricula We Cover</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="curriculum-grid">
+
+
+                <div class="curriculum-card international">
+
+                    <div class="curriculum-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+
+                    <div class="curriculum-content">
+
+                        <h3>International Curriculum</h3>
+
+                        <div class="curriculum-list">
+                            IGCSE • GCSE • IB • AP • A-Levels • Undergraduate
+                        </div>
+
+                        <p>
+                            Comprehensive academic support aligned with
+                            international standards, helping students build
+                            strong fundamentals and prepare confidently
+                            for their academic goals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="curriculum-card indian">
+
+                    <div class="curriculum-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+
+                    <div class="curriculum-content">
+
+                        <h3>Indian Curriculum</h3>
+
+                        <div class="curriculum-list">
+                            CBSE • ISC • State Boards • Undergraduate
+                        </div>
+
+                        <p>
+                            Concept-driven and structured preparation for
+                            school and college students across the Indian
+                            education system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOUNDERS
+    ===================================================== -->
+
+    <section class="section founders-section" id="founders">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Meet Our Founders</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="founders-grid">
+
+
+                <!-- PRATIK MAITY -->
+
+                <div class="founder-card">
+
+                    <div class="founder-photo">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <div class="founder-info">
+
+                        <h3>Pratik Maity</h3>
+
+                        <div class="founder-role">
+                            FOUNDER & PHYSICS SUBJECT EXPERT
+                        </div>
+
+                        <p>
+                            IIT JAM Qualified. Pratik is a Physics
+                            subject expert with a strong academic and
+                            teaching background. He works with students
+                            across multiple subjects and academic levels.
+                        </p>
+
+                        <div class="expert-tags">
+
+                            <span class="expert-tag">Physics</span>
+                            <span class="expert-tag">Chemistry</span>
+                            <span class="expert-tag">Mathematics</span>
+                            <span class="expert-tag">Computer Science</span>
+                            <span class="expert-tag">Python</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AOUSHNIK UPADHYAY -->
+
+                <div class="founder-card">
+
+                    <div class="founder-photo">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+
+                    <div class="founder-info">
+
+                        <h3>Aoushnik Upadhyay</h3>
+
+                        <div class="founder-role">
+                            FOUNDER & MATHEMATICS SUBJECT MATTER EXPERT
+                        </div>
+
+                        <p>
+                            IIT JAM Qualified.Aoushnik is a Mathematics subject matter
+                            expert who teaches students across multiple
+                            academic levels with a strong focus on
+                            conceptual clarity and problem-solving.
+                        </p>
+
+                        <div class="expert-tags">
+
+                            <span class="expert-tag">Mathematics</span>
+                            <span class="expert-tag">Physics</span>
+                            <span class="expert-tag">Chemistry</span>
+                            <span class="expert-tag">Biology</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FACULTY
+    ===================================================== -->
+
+    <section class="section faculty-section" id="faculty">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Our Faculty</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <p class="faculty-intro">
+                Our faculty network brings together experienced
+                educators and subject specialists from different
+                academic backgrounds. More teachers will be added
+                as our academic team grows.
+            </p>
+
+
+            <div class="faculty-grid">
+
+
+                <!-- FACULTY MEMBER 1 -->
+
+                <div class="faculty-card">
+
+                    <div class="faculty-photo">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <h3>Pratik Maity</h3>
+
+                        <div class="faculty-subject">
+                            PHYSICS & SCIENCE
+                        </div>
+
+                        <p>
+                            Physics, Chemistry, Mathematics,
+                            Computer Science & Python.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FACULTY MEMBER 2 -->
+
+                <div class="faculty-card">
+
+                    <div class="faculty-photo">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <h3>Aoushnik Upadhyay</h3>
+
+                        <div class="faculty-subject">
+                            MATHEMATICS
+                        </div>
+
+                        <p>
+                            Mathematics, Physics, Chemistry
+                            & Biology.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FUTURE FACULTY -->
+
+                <div class="faculty-card">
+
+                    <div class="faculty-photo">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <h3>Faculty Member</h3>
+
+                        <div class="faculty-subject">
+                            COMING SOON
+                        </div>
+
+                        <p>
+                            Our faculty team is continuously
+                            expanding with new subject experts.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FUTURE FACULTY -->
+
+                <div class="faculty-card">
+
+                    <div class="faculty-photo">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+
+                    <div class="faculty-info">
+
+                        <h3>Faculty Member</h3>
+
+                        <div class="faculty-subject">
+                            COMING SOON
+                        </div>
+
+                        <p>
+                            More experienced teachers will
+                            be introduced soon.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         WHY ASCENT
+    ===================================================== -->
+
+    <section class="why-section">
+
+        <div class="container">
+
+            <div class="why-title">
+
+                <h2>Why Students Choose Ascend Institute</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="why-grid">
+
+                <div class="why-item">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <p>
+                        Expert faculty across major subjects
+                    </p>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-display"></i>
+                    </div>
+
+                    <p>
+                        Interactive and engaging online classes
+                    </p>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+
+                    <p>
+                        Study materials and practice resources
+                    </p>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <p>
+                        Regular assessments and progress tracking
+                    </p>
+
+                </div>
+
+
+                <div class="why-item">
+
+                    <div class="why-icon">
+                        <i class="fa-regular fa-comments"></i>
+                    </div>
+
+                    <p>
+                        Personalized academic guidance
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         REVIEWS
+    ===================================================== -->
+
+    <section class="section reviews-section" id="reviews">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Student Experiences</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <p class="reviews-intro">
+                A few examples of the kind of learning experience
+                we aim to provide at Ascent Institute.
+            </p>
+
+
+            <div class="reviews-grid">
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            S
+                        </div>
+
+                        <div>
+
+                            <h4>School Student</h4>
+
+                            <span>
+                                Mathematics • International Curriculum
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "What I liked most was that the teacher didn't
+                        rush through the chapter. Whenever I was stuck,
+                        we went back to the basic concept first. It made
+                        the harder questions much easier to approach."
+                    </p>
+
+                </div>
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            A
+                        </div>
+
+                        <div>
+
+                            <h4>Student</h4>
+
+                            <span>
+                                Physics • GCSE / IGCSE
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "The explanations are very detailed but still
+                        easy to follow. I used to have trouble with
+                        numerical problems in Physics, especially
+                        knowing which formula to use. The step-by-step
+                        approach helped a lot."
+                    </p>
+
+                </div>
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            R
+                        </div>
+
+                        <div>
+
+                            <h4>Parent</h4>
+
+                            <span>
+                                Academic Guidance
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "We were looking for someone who would focus
+                        on understanding rather than simply completing
+                        the syllabus. The classes have been structured
+                        and the communication has been very good."
+                    </p>
+
+                </div>
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            M
+                        </div>
+
+                        <div>
+
+                            <h4>College Student</h4>
+
+                            <span>
+                                Mathematics • Undergraduate
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "I needed help with a few topics that I hadn't
+                        understood properly in college. The sessions
+                        focused directly on those gaps instead of
+                        repeating things I already knew."
+                    </p>
+
+                </div>
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            N
+                        </div>
+
+                        <div>
+
+                            <h4>Student</h4>
+
+                            <span>
+                                Chemistry • CBSE
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "I found the classes particularly useful before
+                        tests because we would identify the topics I was
+                        weak in and practise those instead of just going
+                        through everything again."
+                    </p>
+
+                </div>
+
+
+                <div class="review-card">
+
+                    <div class="review-top">
+
+                        <div class="reviewer-avatar">
+                            P
+                        </div>
+
+                        <div>
+
+                            <h4>Parent</h4>
+
+                            <span>
+                                School Student
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+
+                    <p class="review-text">
+                        "The biggest difference we've noticed is the
+                        student's confidence. Questions are encouraged
+                        during the class and concepts are explained in
+                        different ways when necessary."
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="reviews-note">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>
+                    Student experiences shown here are representative
+                    examples. Verified reviews can be added as they
+                    are received.
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTACT
+    ===================================================== -->
+
+    <section class="section contact-section" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Get In Touch</h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-info">
+
+                    <h2>Let's Talk</h2>
+
+                    <p>
+                        Have questions about classes, subjects,
+                        curriculum or admissions? Contact us and
+                        we'll be happy to help.
+                    </p>
+
+
+                    <!-- WHATSAPP -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-item-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>WhatsApp</h4>
+
+                            <a
+                                href="https://wa.me/917003312798"
+                                target="_blank">
+
+                                +91 70033 12798
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRIMARY CALLING -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Call Us</h4>
+
+                            <a href="tel:+917003312798">
+
+                                +91 70033 12798
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SECOND PHONE LEFT BLANK -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Additional Contact</h4>
+
+                            <p>
+                                <!-- Add your second number here later -->
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Email</h4>
+
+                            <a href="mailto:ascent.institute.edtech@gmail.com">
+
+                                ascent.institute.edtech@gmail.com
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT SOCIAL LINKS -->
+
+                    <div class="social-contact">
+
+                        <!-- Replace # with your Facebook URL -->
+
+                        <a
+                            href="https://www.facebook.com/profile.php?id=61573288196342"
+                            target="_blank"
+                            aria-label="Facebook">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+
+                        <!-- Replace # with your Instagram URL -->
+
+                        <a
+                            href="#"
+                            target="_blank"
+                            aria-label="Instagram">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+
+                        <a
+                            href="https://wa.me/917003312798"
+                            target="_blank"
+                            aria-label="WhatsApp">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CONTACT FORM -->
+
+                <div class="contact-form">
+
+                    <h3>Send Us An Enquiry</h3>
+
+                    <form id="contactForm">
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="name">
+                                    Name
+                                </label>
+
+                                <input
+                                    id="name"
+                                    type="text"
+                                    placeholder="Your name"
+                                    required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Phone
+                                </label>
+
+                                <input
+                                    id="phone"
+                                    type="tel"
+                                    placeholder="Your phone number"
+                                    required>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input
+                                id="email"
+                                type="email"
+                                placeholder="Your email address"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="curriculum">
+                                    Curriculum
+                                </label>
+
+                                <select id="curriculum">
+
+                                    <option value="">
+                                        Select curriculum
+                                    </option>
+
+                                    <option>CBSE</option>
+                                    <option>ISC</option>
+                                    <option>IGCSE</option>
+                                    <option>GCSE</option>
+                                    <option>IB</option>
+                                    <option>AP</option>
+                                    <option>A-Levels</option>
+                                    <option>Undergraduate</option>
+                                    <option>Other</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="subject">
+                                    Subject
+                                </label>
+
+                                <select id="subject">
+
+                                    <option value="">
+                                        Select subject
+                                    </option>
+
+                                    <option>Mathematics</option>
+                                    <option>Physics</option>
+                                    <option>Chemistry</option>
+                                    <option>Biology</option>
+                                    <option>Computer Science</option>
+                                    <option>Python</option>
+                                    <option>Other</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                rows="4"
+                                placeholder="Tell us about the student's requirements..."></textarea>
+
+                        </div>
+
+
+                        <button
+                            class="submit-btn"
+                            type="submit">
+
+                            Send Enquiry
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FINAL CTA
+    ===================================================== -->
+
+    <section class="cta">
+
+        <div class="container cta-container">
+
+            <div>
+
+                <h2>
+                    Ready to take the next step?
+                </h2>
+
+                <p>
+                    Start your academic journey with
+                    Ascent Institute.
+                </p>
+
+            </div>
+
+
+            <a href="#contact" class="btn">
+
+                Enquire Now
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer>
+
+        <div class="container footer-container">
+
+
+            <div class="footer-logo">
+
+                <div class="logo-mark"></div>
+
+                <div class="footer-logo-text">
+                    ASCENT INSTITUTE
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                © 2026 Ascent Institute.
+                All rights reserved.
+
+            </div>
+
+
+            <div class="social-links">
+
+
+                <!-- Replace # with your Facebook URL -->
+
+                <a
+                    href="#"
+                    target="_blank"
+                    aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+
+                <!-- Replace # with your Instagram URL -->
+
+                <a
+                    href="#"
+                    target="_blank"
+                    aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <a
+                    href="https://wa.me/917003312798"
+                    target="_blank"
+                    aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+
+                <a
+                    href="mailto:ascent.institute.edtech@gmail.com"
+                    aria-label="Email">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         FLOATING SOCIAL BUTTONS
+    ===================================================== -->
+
+    <div class="floating-social">
+
+
+        <!-- WhatsApp -->
+
+        <a
+            href="https://wa.me/917003312798"
+            target="_blank"
+            class="floating-btn whatsapp"
+            aria-label="Chat on WhatsApp"
+            data-tooltip="WhatsApp">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+        </a>
+
+
+        <!-- Facebook
+             Replace # with your Facebook page URL -->
+
+        <a
+            href="https://www.facebook.com/profile.php?id=61573288196342&rdid=GuewtRMLpjXPhMne&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18K3GhKZQF%2F"
+            target="_blank"
+            class="floating-btn facebook"
+            aria-label="Facebook"
+            data-tooltip="Facebook">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+        </a>
+
+
+        <!-- Instagram
+             Replace # with your Instagram page URL -->
+
+        <a
+            href="https://www.instagram.com/ascend.institute.edtech/"
+            target="_blank"
+            class="floating-btn instagram"
+            aria-label="Instagram"
+            data-tooltip="Instagram">
+
+            <i class="fa-brands fa-instagram"></i>
+
+        </a>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        menuToggle.addEventListener("click", () => {
+
+            navLinks.classList.toggle("active");
+
+            const icon =
+                menuToggle.querySelector("i");
+
+
+            if (navLinks.classList.contains("active")) {
+
+                icon.classList.remove("fa-bars");
+                icon.classList.add("fa-xmark");
+
+            } else {
+
+                icon.classList.remove("fa-xmark");
+                icon.classList.add("fa-bars");
+
+            }
+
+        });
+
+
+
+        /* =====================================================
+           CLOSE MOBILE MENU AFTER CLICKING
+        ===================================================== */
+
+        document
+            .querySelectorAll(".nav-links a")
+            .forEach(link => {
+
+                link.addEventListener("click", () => {
+
+                    navLinks.classList.remove("active");
+
+                    const icon =
+                        menuToggle.querySelector("i");
+
+                    icon.classList.remove("fa-xmark");
+                    icon.classList.add("fa-bars");
+
+                });
+
+            });
+
+
+
+        /* =====================================================
+           CONTACT FORM
+        ===================================================== */
+
+        document
+            .getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                alert(
+                    "Thank you for contacting Ascent Institute! " +
+                    "Our team will get back to you shortly."
+                );
+
+                this.reset();
+
+            });
+
+
+
+        /* =====================================================
+           SMOOTH SCROLL
+        ===================================================== */
+
+        document
+            .querySelectorAll('a[href^="#"]')
+            .forEach(anchor => {
+
+                anchor.addEventListener("click", function(event) {
+
+                    const target =
+                        document.querySelector(
+                            this.getAttribute("href")
+                        );
+
+
+                    if (target) {
+
+                        event.preventDefault();
+
+                        target.scrollIntoView({
+                            behavior: "smooth"
+                        });
+
+                    }
+
+                });
+
+            });
+
+    </script>
+
+</body>
+</html>
